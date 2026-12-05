@@ -353,29 +353,21 @@ button {
 }
 
 .profile-name {
-  margin: 16px 0 4px;
+  margin: 16px 0 6px;
   font-family: var(--font-display);
-  font-size: 1.62rem;
+  font-size: 1.56rem;
   font-weight: 600;
   line-height: 1.15;
   letter-spacing: -0.02em;
   color: var(--text);
 }
 
-.profile-name-zh {
-  font-family: var(--font-sans);
-  font-size: 0.88rem;
-  font-weight: 450;
-  color: var(--text-muted);
-  letter-spacing: 0.06em;
-}
-
 .profile-role {
-  margin: 10px 0 0;
+  margin: 2px 0 0;
   font-family: var(--font-mono);
-  font-size: 0.75rem;
+  font-size: 0.78rem;
   color: var(--text-muted);
-  line-height: 1.45;
+  line-height: 1.4;
 }
 
 .profile-affiliation {
@@ -408,7 +400,7 @@ button {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 6px;
+  gap: 8px;
   margin-top: 16px;
 }
 
@@ -417,25 +409,15 @@ button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 5px;
-  min-width: 34px;
-  height: 34px;
-  padding: 0 9px;
+  width: 36px;
+  height: 36px;
+  padding: 0;
   border: 1px solid var(--line);
   border-radius: 999px;
   background: var(--accent-soft);
   color: var(--accent-strong);
-  font-family: var(--font-mono);
-  font-size: 0.76rem;
-  font-weight: 600;
   cursor: pointer;
   transition: transform 160ms ease, border-color 160ms ease, background 160ms ease;
-}
-
-.profile-links a.icon-only,
-.profile-links button.icon-only {
-  padding: 0;
-  width: 34px;
 }
 
 .profile-links a:hover,
@@ -446,9 +428,19 @@ button {
 }
 
 .profile-links svg {
-  width: 16px;
-  height: 16px;
+  width: 17px;
+  height: 17px;
   flex-shrink: 0;
+}
+
+.profile-links svg.brand-mark {
+  width: 15.5px;
+  height: 15.5px;
+}
+
+.profile-links svg.brand-mark-x {
+  width: 14px;
+  height: 14px;
 }
 
 .pub-btn svg {

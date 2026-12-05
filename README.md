@@ -1,6 +1,6 @@
-# Shen Ouyang · Academic Homepage (`yunzinan.top`)
+# Shen Ou-Yang · Academic Homepage (`yunzinan.top`)
 
-Custom, zero-dependency personal academic homepage for **Shen Ouyang**, styled in visual continuity with [`blog.yunzinan.top`](https://blog.yunzinan.top/).
+Custom, zero-dependency personal academic homepage for **Shen Ou-Yang**, styled in visual continuity with [`blog.yunzinan.top`](https://blog.yunzinan.top/).
 
 ## Structure
 
