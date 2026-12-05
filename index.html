@@ -1,0 +1,566 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shen Ouyang · Academic Homepage</title>
+  <meta name="description" content="Shen Ouyang (欧阳珅) — Graduate student at the School of Software, Tsinghua University. Research in generative visual media, multimodal simulation, and real-world AI.">
+  <meta name="author" content="Shen Ouyang">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="https://yunzinan.top/">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Shen Ouyang">
+  <meta property="og:title" content="Shen Ouyang · Tsinghua University">
+  <meta property="og:description" content="Graduate student at Tsinghua University working on generative visual media, multimodal agents, and real-world AI.">
+  <meta property="og:url" content="https://yunzinan.top/">
+  <meta property="og:image" content="https://yunzinan.top/assets/img/shen-ouyang.jpg">
+  <meta name="twitter:card" content="summary">
+
+  <script>
+    (() => {
+      try {
+        const stored = localStorage.getItem("preferred-theme");
+        const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.dataset.theme =
+          stored === "light" || stored === "dark" ? stored : prefersDark ? "dark" : "light";
+      } catch {
+        // Fallback to default light theme
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+
+  <!-- Floating Frosted Dock (Aligned with blog.yunzinan.top UI + QingIcon) -->
+  <header class="site-header">
+    <div class="site-dock">
+      <a class="dock-brand" href="#top" aria-label="Shen Ouyang home">
+        <span class="dock-brand-dot" aria-hidden="true"></span>
+        <span>Shen Ouyang</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a class="active" href="#about">About</a>
+        <a href="#news">News</a>
+        <a href="#publications">Publications</a>
+        <a href="#projects">Projects</a>
+        <a href="https://blog.yunzinan.top" target="_blank" rel="noopener noreferrer">
+          <span>Blog</span>
+          <svg class="nav-ext-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1" d="M9 5h10v10m0-10L5 19"/>
+          </svg>
+        </a>
+        <a href="uploads/CV.pdf" target="_blank" rel="noopener noreferrer">
+          <span>CV</span>
+          <svg class="nav-ext-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1" d="M9 5h10v10m0-10L5 19"/>
+          </svg>
+        </a>
+      </nav>
+
+      <div class="site-actions">
+        <button
+          class="theme-switch"
+          type="button"
+          data-theme-toggle
+          data-theme-light="Light"
+          data-theme-dark="Dark"
+          aria-label="Toggle color theme"
+          title="Toggle color theme"
+        >
+          <svg class="theme-icon-svg theme-icon-light" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 2v1.5m0 17V22m7.073-17.075-1.061 1.061M5.99 18.006l-1.06 1.061M22 11.997h-1.5m-17 0H2m17.075 7.072-1.06-1.06M5.994 5.986l-1.061-1.06M17 12a5 5 0 1 1-10 0 5 5 0 0 1 10 0"/>
+          </svg>
+          <svg class="theme-icon-svg theme-icon-dark" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.533 3.119A9 9 0 1 0 20.88 13.467M10.535 3.117a8 8 0 0 0 10.347 10.347M18 4.001v2m0 0v2m0-2h-2m2 0h2"/>
+          </svg>
+          <span class="theme-switch-title">Theme</span>
+          <span class="theme-switch-value" data-theme-icon>Light</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="site-main">
+
+    <!-- 01 · Profile + Biography + Education & Exchange -->
+    <section id="about" class="hero-profile" aria-label="Shen Ouyang profile and biography">
+      <aside class="profile-card tech-card">
+        <img
+          class="profile-avatar"
+          src="assets/img/shen-ouyang.jpg"
+          alt="Portrait of Shen Ouyang"
+          width="540"
+          height="675"
+        >
+        <h1 class="profile-name">Shen Ouyang</h1>
+        <div class="profile-name-zh">欧阳珅</div>
+        <p class="profile-role">M.Sc. Student · Software Engineering</p>
+        <a
+          class="profile-affiliation"
+          href="https://www.thss.tsinghua.edu.cn/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Tsinghua University
+        </a>
+        <p class="profile-motto">“Everything we imagine will turn into reality.”</p>
+
+        <div class="profile-links" aria-label="Academic and contact links">
+          <button
+            class="icon-only"
+            type="button"
+            data-copy-text="shen.ouy03@gmail.com"
+            data-copy-label="Copied email: shen.ouy03@gmail.com"
+            aria-label="Copy email shen.ouy03@gmail.com"
+            title="Copy email: shen.ouy03@gmail.com"
+          >
+            <!-- QingIcon: Message/mail-round -->
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.95" d="m3.5 8.5 1.981 1.282a12 12 0 0 0 13.038 0L20.5 8.5m-17-4h17v15h-17z"/>
+            </svg>
+          </button>
+
+          <a
+            class="icon-only"
+            href="https://github.com/yunzinan"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub"
+            title="GitHub (@yunzinan)"
+          >
+            <!-- GitHub Mark -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+              <path d="M8 1.2a6.8 6.8 0 0 0-2.15 13.25c.34.06.46-.15.46-.33v-1.26c-1.88.41-2.28-.8-2.28-.8-.31-.78-.75-.99-.75-.99-.62-.42.05-.41.05-.41.68.05 1.04.7 1.04.7.61 1.04 1.59.74 1.98.56.06-.44.24-.74.43-.91-1.5-.17-3.08-.75-3.08-3.34 0-.74.26-1.34.7-1.82-.07-.17-.3-.86.07-1.79 0 0 .57-.18 1.87.69a6.5 6.5 0 0 1 3.4 0c1.3-.87 1.87-.69 1.87-.69.37.93.14 1.62.07 1.79.43.48.7 1.08.7 1.82 0 2.6-1.58 3.17-3.09 3.33.24.21.46.63.46 1.27v1.88c0 .18.12.4.47.33A6.8 6.8 0 0 0 8 1.2Z"/>
+            </svg>
+          </a>
+
+          <a
+            href="https://blog.yunzinan.top/en/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Personal Blog"
+            title="Blog (blog.yunzinan.top)"
+          >
+            <!-- QingIcon: Education/feather-pen -->
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.95" d="M4.45 18.392c1.343-2.076 5.003-2.633 7.05-2.892 3.556-.45 4.945-2.6 5.834-5.3l-.89-.9.892-.902Q18.668 7.047 20 3C6.667 3 4.89 15.6 4 21"/>
+            </svg>
+            <span>Blog</span>
+          </a>
+
+          <a
+            href="uploads/CV.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Curriculum Vitae PDF"
+            title="Curriculum Vitae (PDF)"
+          >
+            <!-- QingIcon: File/document -->
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.95" d="M9 8h6m-6 4h6m-6 4h3M4.5 3.5h15v17h-15z"/>
+            </svg>
+            <span>CV</span>
+          </a>
+        </div>
+      </aside>
+
+      <div class="hero-right">
+        <article class="bio-card tech-card">
+          <span class="card-kicker">Biography</span>
+          <div class="bio-prose">
+            <p>
+              I am a graduate student at the
+              <a href="https://www.thss.tsinghua.edu.cn/" target="_blank" rel="noopener noreferrer">School of Software, Tsinghua University</a>.
+              Previously, I received my B.Sc. in Computer Science from the
+              <a href="https://cs.nju.edu.cn/" target="_blank" rel="noopener noreferrer">School of Computer Science, Nanjing University</a>
+              in 2025, having transferred from Chemistry after my sophomore year.
+            </p>
+            <p>
+              My research focuses on <strong>generative visual media</strong>, <strong>multimodal planning &amp; simulation</strong>,
+              and <strong>real-world AI systems</strong>—designing controllable models and closed-loop agents that bridge visual simulation
+              with human-centered creative workflows and clinical intelligence.
+            </p>
+            <p>
+              For research discussions or collaborations, feel free to reach out at
+              <a href="mailto:shen.ouy03@gmail.com">shen.ouy03@gmail.com</a>.
+            </p>
+          </div>
+        </article>
+
+        <div class="detail-grid">
+          <section class="detail-card tech-card" aria-labelledby="heading-interests">
+            <h2 id="heading-interests">Research Interests</h2>
+            <ul class="interest-tags">
+              <li>Generative Visual Media</li>
+              <li>Video Diffusion &amp; Simulation</li>
+              <li>Multimodal VLM Agents</li>
+              <li>Medical LLMs</li>
+            </ul>
+          </section>
+
+          <section class="detail-card tech-card" aria-labelledby="heading-education">
+            <h2 id="heading-education">Education &amp; Exchange</h2>
+            <ul class="edu-list">
+              <li class="edu-item">
+                <!-- QingIcon: Clothes/graduation-cap-right -->
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" d="M20 11.047V16.5L12 21l-8-4.5v-5.453M12 9.5l5.25 3.25V21M12 3l10.5 6.5L12 16 1.5 9.5z"/>
+                </svg>
+                <div>
+                  <div class="edu-head">
+                    <strong>M.Sc. in Software Engineering</strong>
+                    <span class="edu-period">2025 – 2028 (exp.)</span>
+                  </div>
+                  <span class="edu-inst">School of Software, Tsinghua University</span>
+                </div>
+              </li>
+
+              <li class="edu-item">
+                <!-- QingIcon: Clothes/graduation-cap-right -->
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" d="M20 11.047V16.5L12 21l-8-4.5v-5.453M12 9.5l5.25 3.25V21M12 3l10.5 6.5L12 16 1.5 9.5z"/>
+                </svg>
+                <div>
+                  <div class="edu-head">
+                    <strong>B.Sc. in Computer Science</strong>
+                    <span class="edu-period">2021 – 2025</span>
+                  </div>
+                  <span class="edu-inst">School of Computer Science, Nanjing University</span>
+                </div>
+              </li>
+
+              <li class="edu-item">
+                <!-- QingIcon: Universe/earth-swap (International Academic Exchange) -->
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" d="M3 12a9 9 0 0 1 9-9m-9 9c0 4.447 3.225 8.14 7.463 8.87M3 12h12.5c0-4.97-1.567-9-3.5-9m0 0a9 9 0 0 1 8.87 7.468M12 3c-1.933 0-3.5 4.03-3.5 9 0 3.086.604 5.81 1.525 7.43M19 14l2 2h-6m1 5-2-2h6"/>
+                </svg>
+                <div>
+                  <div class="edu-head">
+                    <strong>North Carolina State University <span class="edu-badge">Exchange</span></strong>
+                    <span class="edu-period">Jan – Feb 2024</span>
+                  </div>
+                  <span class="edu-inst">Winter Academic Program · Machine Learning Foundations &amp; Applications</span>
+                </div>
+              </li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 · News & Updates -->
+    <section id="news" class="section-block" aria-labelledby="heading-news">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-index">01 / Updates</span>
+          <h2 id="heading-news">News</h2>
+        </div>
+      </div>
+
+      <div class="news-card tech-card">
+        <ul class="news-list">
+          <li class="news-item">
+            <span class="news-date">Nov 2026</span>
+            <p class="news-text">
+              <span class="news-pill">Preprint</span>
+              Released <em>“<a class="inline-link" href="https://shenouy03.github.io/simshoot/" target="_blank" rel="noopener noreferrer">Edit the Shoot, Not the Shot: Aesthetic Portrait Reshooting with Video Action Simulators</a>”</em>
+              on <a class="inline-link" href="https://arxiv.org/abs/2611.37825" target="_blank" rel="noopener noreferrer">arXiv</a>, along with an interactive multi-round walkthrough page.
+            </p>
+          </li>
+          <li class="news-item">
+            <span class="news-date">Oct 2026</span>
+            <p class="news-text">
+              Launched my redesigned bilingual blog at
+              <a class="inline-link" href="https://blog.yunzinan.top/" target="_blank" rel="noopener noreferrer">blog.yunzinan.top</a>
+              for research notes, engineering logs, and essays.
+            </p>
+          </li>
+          <li class="news-item">
+            <span class="news-date">Sep 2025</span>
+            <p class="news-text">
+              Started my Master’s program at the
+              <a class="inline-link" href="https://www.thss.tsinghua.edu.cn/" target="_blank" rel="noopener noreferrer">School of Software, Tsinghua University</a>.
+            </p>
+          </li>
+          <li class="news-item">
+            <span class="news-date">Jun 2025</span>
+            <p class="news-text">
+              Graduated with a B.Sc. in Computer Science from
+              <a class="inline-link" href="https://cs.nju.edu.cn/" target="_blank" rel="noopener noreferrer">Nanjing University</a>.
+            </p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 03 · Selected Publications -->
+    <section id="publications" class="section-block" aria-labelledby="heading-publications">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-index">02 / Research</span>
+          <h2 id="heading-publications">Selected Publications</h2>
+        </div>
+        <p class="section-note">* denotes corresponding author</p>
+      </div>
+
+      <div class="pub-list">
+        <article class="pub-card tech-card" id="pub-simshoot">
+          <div class="pub-media-col" data-media-card>
+            <div class="pub-media-stage">
+              <div class="pub-media-pane" data-media-pane="demo">
+                <video
+                  autoplay
+                  loop
+                  muted
+                  playsinline
+                  preload="metadata"
+                  poster="assets/papers/simshoot-demo-poster.jpg"
+                >
+                  <source src="assets/papers/simshoot-demo.mp4" type="video/mp4">
+                </video>
+              </div>
+
+              <div class="pub-media-pane contain" data-media-pane="teaser" hidden>
+                <img
+                  src="assets/papers/simshoot-teaser.jpg"
+                  alt="SimShoot Figure 1: Multi-round closed-loop portrait reshooting across pose, gaze, and camera orbit"
+                  data-zoomable
+                  data-caption="SimShoot Figure 1 — Closed-loop multi-round portrait reshooting across pose, gaze, and camera orbit with coarse-to-fine frame selection."
+                  tabindex="0"
+                >
+              </div>
+
+              <div class="pub-media-pane contain" data-media-pane="workflow" hidden>
+                <img
+                  src="assets/papers/simshoot-workflow.jpg"
+                  alt="SimShoot Method Architecture: VLM Planner, 7-Adapter Video Action Simulator, and Coarse-to-Fine Selector"
+                  data-zoomable
+                  data-caption="SimShoot Closed-Loop Architecture — Coupling a VLM Planner, a 7-LoRA Video Diffusion Action Simulator, and a Coarse-to-Fine Selector."
+                  tabindex="0"
+                >
+              </div>
+            </div>
+
+            <div class="pub-media-tabs">
+              <div class="media-tab-group" role="tablist" aria-label="SimShoot media view">
+                <button class="media-tab active" type="button" data-media-tab="demo">Demo</button>
+                <button class="media-tab" type="button" data-media-tab="teaser">Teaser</button>
+                <button class="media-tab" type="button" data-media-tab="workflow">Method</button>
+              </div>
+              <span class="media-zoom-hint" data-media-hint>24fps closed-loop rollout</span>
+            </div>
+          </div>
+
+          <div class="pub-body">
+            <div class="pub-venue-row">
+              <span class="pub-venue-badge">arXiv Preprint · 2026</span>
+              <span class="pub-id">arXiv:2611.37825</span>
+            </div>
+
+            <h3 class="pub-title">
+              <a href="https://shenouy03.github.io/simshoot/" target="_blank" rel="noopener noreferrer">
+                Edit the Shoot, Not the Shot: Aesthetic Portrait Reshooting with Video Action Simulators
+              </a>
+            </h3>
+
+            <p class="pub-authors">
+              <span class="author-self">Shen Ou-Yang</span>,
+              Dong Chen,
+              Xianhui Lin,
+              Xiaoming Li<sup>*</sup>
+            </p>
+
+            <p class="pub-tldr">
+              Decouples <em>which</em> photographic adjustment to make from <em>how far</em> to execute it by coupling a VLM planner and coarse-to-fine frame selector with 7 single-action LoRA video simulators in a closed loop.
+            </p>
+
+            <div class="pub-links" aria-label="Publication links">
+              <button class="pub-btn" type="button" data-drawer-toggle="abs-simshoot" aria-expanded="false">
+                <!-- QingIcon: Education/book-open-2-text -->
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 5v15m0 0s1.889-1 4.25-1 4.25 1 4.25 1V5s-1.889-1-4.25-1S12 5 12 5s-1.889-1-4.25-1S3.5 5 3.5 5v15s1.889-1 4.25-1S12 20 12 20M6.75 10h2m-2 4h2"/>
+                </svg>
+                <span>Abs</span>
+              </button>
+
+              <a class="pub-btn" href="https://arxiv.org/abs/2611.37825" target="_blank" rel="noopener noreferrer">
+                <!-- QingIcon: File/file-text -->
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.5 3.25v5h5m-10.5 4h3m-3 4h6m4.5 4.5h-15V3.25h10.172a2 2 0 0 1 1.414.586l2.828 2.828a2 2 0 0 1 .586 1.414z"/>
+                </svg>
+                <span>arXiv</span>
+              </a>
+
+              <a class="pub-btn" href="https://shenouy03.github.io/simshoot/" target="_blank" rel="noopener noreferrer">
+                <!-- QingIcon: Universe/earth -->
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 0 1-9 9m9-9a9 9 0 0 0-9-9m9 9H3m9 9a9 9 0 0 1-9-9m9 9c1.933 0 3.5-4.03 3.5-9S13.933 3 12 3m0 18c-1.933 0-3.5-4.03-3.5-9s1.567-9 3.5-9m-9 9a9 9 0 0 1 9-9"/>
+                </svg>
+                <span>Website</span>
+              </a>
+
+              <a class="pub-btn" href="https://shenouy03.github.io/simshoot/#sec-video" target="_blank" rel="noopener noreferrer">
+                <!-- QingIcon: Media/circle-play -->
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0m-5 0-6 3.5v-7z"/>
+                </svg>
+                <span>Video</span>
+              </a>
+
+              <a class="pub-btn" href="https://huggingface.co/papers/2611.37825" target="_blank" rel="noopener noreferrer">
+                <!-- QingIcon: Ai/sparkles -->
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 4 1.068 2.452a8 8 0 0 0 3.756 3.96L16 11.5l-2.176 1.088a8 8 0 0 0-3.756 3.96L9 19l-1.068-2.452a8 8 0 0 0-3.756-3.96L2 11.5l2.176-1.088a8 8 0 0 0 3.756-3.96zm9.5 10 .499 1.068a4 4 0 0 0 1.933 1.933L22 17.5l-1.068.499a4 4 0 0 0-1.933 1.933L18.5 21l-.499-1.068a4 4 0 0 0-1.933-1.933L15 17.5l1.068-.499a4 4 0 0 0 1.933-1.933zM18 3l.34.727a4 4 0 0 0 1.933 1.934L21 6l-.727.34a4 4 0 0 0-1.933 1.933L18 9l-.34-.727a4 4 0 0 0-1.933-1.933L15 6l.727-.34a4 4 0 0 0 1.933-1.933z"/>
+                </svg>
+                <span>HF Paper</span>
+              </a>
+
+              <a class="pub-btn" href="https://github.com/shenouy03/SimShoot" target="_blank" rel="noopener noreferrer">
+                <!-- QingIcon: Code/code-simple -->
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m8 6-6 6 6 6m8-12 6 6-6 6"/>
+                </svg>
+                <span>Code</span>
+              </a>
+
+              <button class="pub-btn" type="button" data-drawer-toggle="bib-simshoot" aria-expanded="false">
+                <!-- QingIcon: Code/brackets-curly -->
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 4H7a2 2 0 0 0-2 2v4l-2 2 2 2v4a2 2 0 0 0 2 2h1m8-16h1a2 2 0 0 1 2 2v4l2 2-2 2v4a2 2 0 0 1-2 2h-1"/>
+                </svg>
+                <span>BibTeX</span>
+              </button>
+            </div>
+
+            <div class="pub-drawer" id="abs-simshoot" hidden>
+              <p>
+                <strong>Abstract —</strong> Aesthetic portrait reshooting aims to improve portrait aesthetics through adjustments available during a photoshoot, including camera control, pose, expression, and lighting. Existing image editors can produce appealing outputs without realizing requested photographic changes, while their single-image outputs make the extent of each adjustment hard to control.
+              </p>
+              <p>
+                We propose <strong>SimShoot</strong>, a framework that edits the shoot rather than the shot by decoupling which adjustment to make from how far to execute it. A vision-language planner proposes one photographic action at a time; a video diffusion model adapted with 7 single-action LoRAs rolls it out as a continuous 39-frame transition exposing intermediate extents; and a coarse-to-fine selector keeps the best frame or rejects the rollout in a closed loop. Across our 240-portrait <strong>AesReShot-Eval</strong> benchmark, SimShoot surpasses reshooting and open-weight baselines in both automatic portrait aesthetics and human preference.
+              </p>
+            </div>
+
+            <div class="pub-drawer" id="bib-simshoot" hidden>
+              <div class="bibtex-wrap">
+                <button class="bibtex-copy" type="button" data-copy-target="bib-code-simshoot">Copy</button>
+                <pre id="bib-code-simshoot">@article{ouyang2026simshoot,
+  title   = {Edit the Shoot, Not the Shot: Aesthetic Portrait Reshooting with Video Action Simulators},
+  author  = {Ou-Yang, Shen and Chen, Dong and Lin, Xianhui and Li, Xiaoming},
+  journal = {arXiv preprint arXiv:2611.37825},
+  year    = {2026}
+}</pre>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 04 · Selected Projects -->
+    <section id="projects" class="section-block" aria-labelledby="heading-projects">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-index">03 / Engineering &amp; Past Work</span>
+          <h2 id="heading-projects">Selected Projects</h2>
+        </div>
+      </div>
+
+      <div class="project-list">
+        <article class="project-card tech-card">
+          <a class="project-thumb" href="https://bci-vr.yunzinan.top/" target="_blank" rel="noopener noreferrer">
+            <img
+              src="assets/img/bci-vr.jpg"
+              alt="EEG-Based Brain-Computer Interaction in Virtual Reality"
+              loading="lazy"
+            >
+          </a>
+
+          <div class="project-body">
+            <div class="project-meta">
+              <span>Jul 2023 – Jul 2024</span>
+              <span>·</span>
+              <span>Nanjing University · National Undergraduate Innovation Program (Lead)</span>
+            </div>
+
+            <h3 class="project-title">
+              <a href="https://bci-vr.yunzinan.top/" target="_blank" rel="noopener noreferrer">
+                EEG-Based Brain-Computer Interaction in Virtual Reality
+              </a>
+            </h3>
+
+            <p class="project-desc">
+              Led a National College Students’ Innovation Training Program building an EEG-driven brain-computer interaction system in virtual reality, exploring sequence and transformer models (GRU, LSTM, EEG-Conformer) for non-invasive neural signal analysis and emotion/intent decoding.
+            </p>
+
+            <div class="project-footer">
+              <a class="pub-btn" href="https://bci-vr.yunzinan.top/" target="_blank" rel="noopener noreferrer">
+                <!-- QingIcon: Internet/window-link -->
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.5 8.781V4.5h-17v15h6.281M6.75 7.75h.01m3.49 0h.01m3.49 0h.01m2.695 5.616a2.955 2.955 0 1 1 4.18 4.179m-6.27-2.09a2.955 2.955 0 1 0 4.18 4.18m-.697-3.483-.696.696M7 7.75a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0m3.5 0a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0m3.5 0a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0"/>
+                </svg>
+                <span>Project Site</span>
+              </a>
+              <span class="tech-tag">EEG / BCI</span>
+              <span class="tech-tag">Virtual Reality</span>
+              <span class="tech-tag">Deep Learning</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Visitor Tracker (MapMyVisitors, aligned with blog.yunzinan.top/en/about/) -->
+    <div class="visitor-map-section" aria-label="Visitor map">
+      <div class="visitor-map-frame">
+        <a href="https://mapmyvisitors.com/web/1c60a" title="Visit tracker" target="_blank" rel="noopener noreferrer">
+          <img
+            src="https://mapmyvisitors.com/map.png?d=YAch6INZK6nruwpkK4ftfrwzJpBLMQsaFootQ_avrVE&amp;cl=ffffff"
+            alt="Visit tracker"
+            width="180"
+            height="114"
+            loading="lazy"
+            decoding="async"
+            onerror="this.closest('.visitor-map-section').hidden=true"
+          >
+        </a>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Minimalist Footer -->
+  <footer class="site-footer">
+    <div class="footer-left">
+      <span>© 2026 Shen Ouyang</span>
+      <span>·</span>
+      <span class="footer-mono">Beijing, China</span>
+    </div>
+    <div class="footer-right footer-mono">
+      <a href="mailto:shen.ouy03@gmail.com">shen.ouy03@gmail.com</a>
+      <a href="https://github.com/yunzinan" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://blog.yunzinan.top" target="_blank" rel="noopener noreferrer">Blog</a>
+      <a href="uploads/CV.pdf" target="_blank" rel="noopener noreferrer">CV</a>
+    </div>
+  </footer>
+
+  <!-- Copy Notification Toast -->
+  <div class="copy-toast" data-copy-toast role="status" aria-live="polite"></div>
+
+  <!-- Full-Screen Image Lightbox -->
+  <div class="image-lightbox" data-lightbox hidden role="dialog" aria-modal="true" aria-label="Figure preview">
+    <button class="image-lightbox-close" type="button" data-lightbox-close aria-label="Close figure preview">×</button>
+    <figure class="image-lightbox-figure">
+      <img data-lightbox-img alt="">
+      <figcaption class="image-lightbox-caption" data-lightbox-caption hidden></figcaption>
+    </figure>
+  </div>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
