@@ -117,11 +117,11 @@ button {
   position: relative;
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: center;
   gap: 14px;
   width: min(var(--page-width), calc(100% - 8px));
   margin: 0 auto;
-  padding: 10px 14px;
+  padding: 11px 16px;
   border: 1px solid var(--line);
   border-radius: var(--radius-xl);
   background: color-mix(in srgb, var(--bg-elevated) 86%, transparent);
@@ -129,28 +129,6 @@ button {
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   pointer-events: auto;
-}
-
-.dock-brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 6px 10px;
-  border-radius: 999px;
-  font-family: var(--font-display);
-  font-size: 0.96rem;
-  font-weight: 600;
-  letter-spacing: -0.01em;
-  color: var(--text);
-  white-space: nowrap;
-}
-
-.dock-brand-dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 999px;
-  background: var(--text);
-  opacity: 0.82;
 }
 
 .site-nav {
@@ -202,9 +180,14 @@ button {
 }
 
 .site-actions {
+  position: absolute;
+  top: 50%;
+  right: 14px;
   display: flex;
   align-items: center;
+  justify-content: flex-end;
   gap: 8px;
+  transform: translateY(-50%);
 }
 
 .theme-switch {
@@ -1170,6 +1153,15 @@ html.lightbox-open body {
    ========================================================================== */
 
 @media (max-width: 920px) and (min-width: 681px) {
+  .site-dock {
+    justify-content: space-between;
+  }
+
+  .site-actions {
+    position: static;
+    transform: none;
+  }
+
   .hero-profile {
     grid-template-columns: 196px minmax(0, 1fr);
     gap: 18px;
@@ -1204,20 +1196,25 @@ html.lightbox-open body {
   }
 
   .site-dock {
-    flex-wrap: wrap;
-    justify-content: space-between;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
     border-radius: 18px;
-    padding: 10px 12px;
+    padding: 12px;
   }
 
   .site-nav {
-    order: 3;
     width: 100%;
     justify-content: flex-start;
     overflow-x: auto;
     flex-wrap: nowrap;
-    padding-top: 6px;
-    border-top: 1px solid var(--line);
+    padding-bottom: 2px;
+  }
+
+  .site-actions {
+    position: static;
+    justify-content: flex-start;
+    transform: none;
   }
 
   .hero-profile,
